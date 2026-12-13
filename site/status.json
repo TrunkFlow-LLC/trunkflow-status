@@ -1,18 +1,18 @@
 {
   "version": 1,
-  "checked_at": "2026-12-13T00:13:44.067Z",
+  "checked_at": "2026-12-13T13:31:29.785Z",
   "services": [
     {
       "id": "web",
       "state": "operational",
-      "checked_at": "2026-12-13T00:13:44.067Z",
-      "last_success_at": "2026-12-13T00:13:44.067Z"
+      "checked_at": "2026-12-13T13:31:29.785Z",
+      "last_success_at": "2026-12-13T13:31:29.785Z"
     },
     {
       "id": "cloud",
       "state": "operational",
-      "checked_at": "2026-12-13T00:13:44.067Z",
-      "last_success_at": "2026-12-13T00:13:44.067Z"
+      "checked_at": "2026-12-13T13:31:29.785Z",
+      "last_success_at": "2026-12-13T13:31:29.785Z"
     }
   ]
 }
